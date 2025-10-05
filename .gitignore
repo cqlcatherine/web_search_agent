@@ -1,0 +1,27 @@
+# macOS system file
+.DS_Store
+
+# Python cache
+__pycache__/
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Log and temporary output files
+*.log
+*.txt
+*.json
+
+# Model report folders (likely generated output)
+reports_md_claude-opus-4-1/
+reports_md_claude-opus-4-1 copy/
+reports_md_claude-sonnet-4/
+reports_md_claude-sonnet-4 back_up/
+reports_md_opus-4-1-9-29/
+reports_md_sonnet-4-9-26/
+
+# Any large or generated data
+data/
